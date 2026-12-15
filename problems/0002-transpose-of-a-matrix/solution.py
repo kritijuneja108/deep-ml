@@ -5,7 +5,7 @@ def transpose_matrix(a:list[list[int|float]]):
     m,n = A.shape
     M = int(m)
     N = int(n)
-    B = np.empty((N,M))
+    B = np.empty((N,M), dtype = A.dtype)
     for i in range(0,M):
         for x in range(0,N):
             B[x,i] = A[i,x] 
