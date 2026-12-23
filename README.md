@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 19 problems · 0 labs · 5 math · 2 intuition
+**27** solved · 20 problems · 0 labs · 5 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-21 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-23 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-12-22 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |
+| [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-12-23 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
 
 ## Math
 
