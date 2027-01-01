@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:48:17.279Z",
+  "generated_at": "2027-01-01T17:28:48.312Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -441,6 +441,19 @@
       "path": "math/0114-bagging-variance-reduction-and-random-forests",
       "first_solved_at": "2026-12-31T17:48:18.291Z",
       "last_pushed_at": "2026-12-31T17:48:18.291Z"
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2027-01-01T17:28:48.385Z",
+      "last_pushed_at": "2027-01-01T17:28:48.385Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
